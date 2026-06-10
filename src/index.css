@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Fira Code';
+  font-style: normal;
+  font-weight: 400 700;
+  src: url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&display=swap');
+}
+
+body {
+  margin: 0;
+  font-family: 'Fira Code', 'Cascadia Code', 'JetBrains Mono', ui-monospace, Consolas, monospace;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* ====== Light theme overrides ====== */
+.theme-light {
+  --grid-color: rgba(0, 0, 0, 0.06);
+}
+.theme-light .bg-gray-950 { background-color: #f8fafc; }
+.theme-light .bg-gray-900 { background-color: #ffffff; }
+.theme-light .bg-gray-800 { background-color: #f1f5f9; }
+.theme-light .bg-gray-700 { background-color: #e2e8f0; }
+.theme-light .bg-gray-900\/60 { background-color: rgba(248, 250, 252, 0.6); }
+.theme-light .bg-gray-900\/50 { background-color: rgba(248, 250, 252, 0.5); }
+.theme-light .bg-gray-800\/50 { background-color: rgba(241, 245, 249, 0.5); }
+
+.theme-light .text-gray-100 { color: #0f172a; }
+.theme-light .text-gray-200 { color: #1e293b; }
+.theme-light .text-gray-300 { color: #334155; }
+.theme-light .text-gray-400 { color: #64748b; }
+.theme-light .text-gray-500 { color: #94a3b8; }
+.theme-light .text-gray-600 { color: #cbd5e1; }
+
+.theme-light .border-gray-700 { border-color: #e2e8f0; }
+.theme-light .border-gray-600 { border-color: #cbd5e1; }
+
+.theme-light .hover\:bg-gray-700:hover { background-color: #cbd5e1; }
+.theme-light .hover\:bg-gray-800:hover { background-color: #e2e8f0; }
+.theme-light .hover\:text-gray-200:hover { color: #0f172a; }
+.theme-light .hover\:text-blue-400:hover { color: #2563eb; }
+.theme-light .hover\:text-red-400:hover { color: #dc2626; }
+
+.theme-light .bg-blue-600 { background-color: #3b82f6; }
+.theme-light .bg-blue-600\/20 { background-color: rgba(59, 130, 246, 0.12); }
+.theme-light .bg-blue-500\/10 { background-color: rgba(59, 130, 246, 0.08); }
+.theme-light .text-blue-300 { color: #1d4ed8; }
+.theme-light .text-blue-400 { color: #2563eb; }
+.theme-light .border-blue-500\/30 { border-color: rgba(59, 130, 246, 0.25); }
+.theme-light .focus\:border-blue-500:focus { border-color: #3b82f6; }
+
+.theme-light .bg-green-600 { background-color: #22c55e; }
+.theme-light .text-green-400 { color: #16a34a; }
+
+.theme-light .bg-red-900\/20 { background-color: rgba(239, 68, 68, 0.08); }
+.theme-light .text-red-400 { color: #dc2626; }
+.theme-light .hover\:bg-red-900\/50:hover { background-color: rgba(239, 68, 68, 0.12); }
+
+.theme-light .bg-gray-800 input,
+.theme-light .bg-gray-700 input,
+.theme-light .bg-gray-800 select,
+.theme-light .bg-gray-700 select,
+.theme-light .bg-gray-800 textarea,
+.theme-light .bg-gray-700 textarea {
+  background-color: #ffffff;
+  color: #0f172a;
+  border-color: #e2e8f0;
+}
+
+/* Keep the ASCII output terminal-like */
+.theme-light .bg-gray-950.text-green-400 {
+  background-color: #1e293b;
+  color: #4ade80;
+}
