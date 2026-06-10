@@ -14,6 +14,10 @@ A drag-and-drop UI layout editor that generates Unicode box-drawing ASCII output
 - i18n: English / Chinese
 - Theme: Dark / Light
 
+## Screenshot
+
+![ASCII UI Editor](images/main.jpg)
+
 ## Quick Start
 
 ```bash

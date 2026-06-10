@@ -14,6 +14,10 @@
 - 中英文切换
 - 暗色/亮色主题
 
+## 截图
+
+![ASCII UI Editor](images/main.jpg)
+
 ## 快速开始
 
 ```bash
